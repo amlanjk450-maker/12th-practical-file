@@ -1,0 +1,14 @@
+# Ignore temporary test files generated during program execution
+*.dat
+*.db
+story.txt
+filtered.txt
+notes.txt
+source.txt
+target.txt
+item.csv
+items.csv
+user.csv
+temp.dat
+__pycache__/
+*.pyc
